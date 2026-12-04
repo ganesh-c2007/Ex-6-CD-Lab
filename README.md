@@ -81,6 +81,7 @@ t2 = t1 - c
 ```
 
 # OUTPUT
+<img width="1920" height="1080" alt="Screenshot 2026-12-04 181125" src="https://github.com/user-attachments/assets/0f8856f0-c62d-4fc7-8932-d15425569271" />
 
 
 # Result
